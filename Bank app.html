@@ -1,0 +1,35 @@
+<html>
+    <head>
+        <title>Bank app</title>  
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h1>Bank App</h1>
+        <h2>Know where your money goes!!</h2>
+        <h3>An app that tracts your income and expense</h3>
+        <label>Name of the person</label>
+        <input type="text" id="Name"><br>
+        <br>
+        <label>Purpose of Debit</label>
+        <input type="text" id="Purpose"><br>
+        <br>
+        <label>Source of credit</label>
+        <select name="Mode of payment" id="mode_of_payment">
+            <option value="online">Online transfer</option>
+            <option value="Credit card">Credit card</option>
+            <option value="Payroll">Payroll</option>
+            <option value="ATM">ATM</option>
+            <option value="Cash">Cash</option>
+        </select><br>
+        <br>
+        <label>Enter Transaction Amount</label>
+        <input type="number" placeholder="Enter Amount" id="entered_amount"><br>
+        <br>
+        <br>
+        <button id="credit_btn">Credit</button>  
+        <button id="debit_btn">Debit</button>
+        <p>Your Account Balance is: Rs.<span id="current_balance">0</span></p>
+        <script src="script.js"></script>
+       
+    </body>
+</html>

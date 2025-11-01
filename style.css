@@ -1,0 +1,28 @@
+*{
+    text-align:left;
+}
+h1{
+    color: indianred;
+    font-family:'Times New Roman', Times, serif
+    font-weight: bolder;
+}
+h2{
+    color: crimson;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-style: italic;
+    text-shadow: 2px 2px 1px burlywood;
+}
+h3{
+    color: lightcoral;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-style: italic;
+}
+body{
+    background-image: url(bank.webp);
+    background-size: cover;
+}
+#Name,#Purpose,#mode_of_payment,#entered_amount{
+    font-size: large;
+    color: lightcoral;
+}
+
